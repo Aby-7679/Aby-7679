@@ -1,16 +1,24 @@
-## Hi there 👋
-
-<!--
-**Aby-7679/Aby-7679** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 Hey, I'm Abhinand V
+B.Tech Data Science @ SRMIST '29 · Learning Python, Data Analytics & AI
+I'm a data science student from Kerala, currently building my foundation in
+Python and data analytics — one small project at a time. I lead events for the
+SRM IST ACM Student Chapter and I'm exploring AI and GPU-accelerated computing
+through the NVIDIA 6G Developer Program.
+---
+🛠️ Currently learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+🚀 Featured project
+Pandas Data Cleaning —
+cleaning messy datasets with Pandas in Jupyter: null handling, duplicates,
+type conversions and column formatting.
+📊 My GitHub journey
+![GitHub Streak](https://streak-stats.demolab.com?user=Aby-7679&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aby-7679&layout=compact&theme=tokyonight&hide_border=true)
+📫 Connect with me
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+---
+Small steps every day. 📈
