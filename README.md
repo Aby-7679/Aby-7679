@@ -16,7 +16,7 @@ I'm a data science student from Kerala, currently building my foundation in Pyth
 
 ### 🚀 Featured project
 
-**[HPRMS (CarePlus)](https://github.com/Aby-7679/HPRMS)** — a full-stack hospital management platform with role-based portals for patients, doctors, pharmacists and lab technicians, appointment booking, electronic medical records, digital prescriptions and billing, plus an AI-powered assistant built with Google Gemini.
+**[HPRMS (CarePlus)](https://github.com/Aby-7679/HPRMS)** — a full-stack hospital management platform with role-based portals for patients, doctors, pharmacists and lab technicians, appointment booking, electronic medical records, digital prescriptions and billing, plus an AI-powered assistant built .
 
 ### 📊 My GitHub journey
 
