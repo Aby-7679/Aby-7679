@@ -20,9 +20,10 @@ I'm a data science student from Kerala, currently building my foundation in Pyth
 
 ### 📊 My GitHub journey
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Aby-7679&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aby-7679&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aby-7679&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aby-7679&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ### 📫 Connect with me
 
