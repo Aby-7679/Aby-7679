@@ -16,7 +16,7 @@ I'm a data science student from Kerala, currently building my foundation in Pyth
 
 ### 🚀 Featured project
 
-**[Pandas Data Cleaning](https://github.com/Aby-7679/My-first_project)** — cleaning messy datasets with Pandas in Jupyter: null handling, duplicates, type conversions and column formatting.
+**[HPRMS (CarePlus)](https://github.com/Aby-7679/HPRMS)** — a full-stack hospital management platform with role-based portals for patients, doctors, pharmacists and lab technicians, appointment booking, electronic medical records, digital prescriptions and billing, plus an AI-powered assistant built with Google Gemini.
 
 ### 📊 My GitHub journey
 
